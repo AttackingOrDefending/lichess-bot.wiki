@@ -19,3 +19,7 @@ If you want to record the output to a log file, add the `-l` or `--logfile` alon
 ```
 python3 lichess-bot.py --logfile log.txt
 ```
+
+## To Quit
+- Press `CTRL+C`.
+- It may take some time to quit.
