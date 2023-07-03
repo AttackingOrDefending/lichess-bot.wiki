@@ -20,6 +20,11 @@ If you want to record the output to a log file, add the `-l` or `--logfile` alon
 python3 lichess-bot.py --logfile log.txt
 ```
 
+If you want to specify a different config file, add the `--config` along with a file name:
+```
+python3 lichess-bot.py --config config2.yml
+```
+
 ### To run as a service
 - Here's an example systemd service definition:
 ```ini
