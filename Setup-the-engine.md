@@ -10,7 +10,7 @@ Within the file `config.yml`:
 As an optional convenience, there is a folder named `engines` within the lichess-bot folder where you can copy your engine and all the files it needs. This is the default executable location in the `config.yml.default` file.
 
 ## For Leela Chess Zero
-### <a name="leelachesszero"></a> LeelaChessZero: Mac/Linux
+### LeelaChessZero: Mac/Linux
 - Download the weights for the id you want to play from [here](https://lczero.org/play/networks/bestnets/).
 - Extract the weights from the zip archive and rename it to `latest.txt`.
 - For Mac/Linux, build the lczero binary yourself following [LeelaChessZero/lc0/README](https://github.com/LeelaChessZero/lc0/blob/master/README.md).
