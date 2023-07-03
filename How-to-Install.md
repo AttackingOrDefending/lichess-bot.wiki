@@ -1,4 +1,4 @@
-### Mac/Linux:
+### Mac/Linux
 - **NOTE: Only Python 3.9 or later is supported!**
 - Download the repo into lichess-bot directory.
 - Navigate to the directory in cmd/Terminal: `cd lichess-bot`.
@@ -15,7 +15,7 @@ python3 -m pip install -r requirements.txt
 - Copy `config.yml.default` to `config.yml`.
 - Edit the variants: `supported_variants` and time controls: `supported_tc` from the `config.yml` file as necessary.
 
-### Windows:
+### Windows
 - **NOTE: Only Python 3.9 or later is supported!**
 - If needed, install Python:
   - [Download Python here](https://www.python.org/downloads/).
