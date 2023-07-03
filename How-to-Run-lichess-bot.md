@@ -1,4 +1,4 @@
-## To Run
+## Running lichess-bot
 After activating the virtual environment created in the installation steps (the `source` line for Linux and Macs or the `activate` script for Windows), run
 ```
 python3 lichess-bot.py
@@ -25,7 +25,7 @@ If you want to specify a different config file, add the `--config` along with a 
 python3 lichess-bot.py --config config2.yml
 ```
 
-### To run as a service
+### Running as a service
 - Here's an example systemd service definition:
 ```ini
 [Unit]
@@ -45,6 +45,6 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-## To Quit
+## Quitting
 - Press `CTRL+C`.
 - It may take some time to quit.
