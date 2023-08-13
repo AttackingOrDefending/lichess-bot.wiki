@@ -4,3 +4,10 @@
 - Once your account has been created and you are logged in, [create a personal OAuth2 token with the "Play games with the bot API" (`bot:play`) scope](https://lichess.org/account/oauth/token/create?scopes[]=bot:play&description=lichess-bot) selected and a description added.
 - A `token` (e.g. `xxxxxxxxxxxxxxxx`) will be displayed. Store this in the `config.yml` file as the `token` field. You can also set the token in the environment variable `$LICHESS_BOT_TOKEN`.
 - **NOTE: You won't see this token again on Lichess, so do save it.**
+
+ifdef::env-github[]
+**Next step**: https://github.com/lichess-bot-devs/lichess-bot/wiki/How-to-create-a-Lichess-OAuth-token[Create a Lichess OAuth token]
+endif::[]
+ifndef::env-github[]
+**Next step**: link:./How-to-create-a-Lichess-OAuth-token.md[Create a Lichess OAuth token]
+endif::[]
